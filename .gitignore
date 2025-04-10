@@ -1,0 +1,28 @@
+# Compiled binaries
+/app
+/build
+
+# Go modules
+/vendor
+
+# Go binaries
+*.exe
+*.o
+*.a
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/.DS_Store
+
+# Wails build directory
+frontend/wailsjs/
+
+# Other
+.DS_Store
+*.swp
+*.tmp
+
+build/bin
+node_modules
+frontend/dist
